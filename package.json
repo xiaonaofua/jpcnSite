@@ -1,0 +1,17 @@
+{
+  "name": "info-aggregator-jp-cn",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "fetch": "node scripts/fetch.mjs",
+    "build": "node scripts/build.mjs",
+    "dev": "node scripts/build.mjs && node scripts/serve.mjs"
+  },
+  "dependencies": {
+    "fast-xml-parser": "^4.3.2",
+    "fs-extra": "^11.2.0",
+    "node-fetch": "^3.3.2",
+    "yaml": "^2.5.0"
+  }
+}

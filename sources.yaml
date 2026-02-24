@@ -1,0 +1,17 @@
+feeds:
+  nursing_homes:
+    - type: rss
+      name: GoogleNews
+      url: "https://news.google.com/rss/search?q=%E4%BB%8B%E8%AD%B7+%E4%B8%AD%E5%9B%BD%E8%AA%9E+%E5%AF%BE%E5%BF%9C+%E8%80%81%E4%BA%BA%E3%83%9B%E3%83%BC%E3%83%A0+%E6%97%A5%E6%9C%AC&hl=ja&gl=JP&ceid=JP:ja"
+      include:
+        - "中国語"
+        - "華人"
+        - "中国人"
+  new_restaurants:
+    - type: rss
+      name: GoogleNews
+      url: "https://news.google.com/rss/search?q=%E4%B8%AD%E5%8D%8E%20OR%20%E4%B8%AD%E8%8F%AF%20OR%20%E4%B8%AD%E5%9B%BD%E6%96%99%E7%90%86%20OR%20%E4%B8%AD%E8%8F%AF%E6%96%99%E7%90%86%20%E6%96%B0%E8%A6%8F%E3%82%AA%E3%83%BC%E3%83%97%E3%83%B3%20OR%20%E9%96%8B%E5%BA%97%20site:jp&hl=ja&gl=JP&ceid=JP:ja"
+      include:
+        - "開店"
+        - "新規オープン"
+        - "新店"
